@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+
+<main layout:fragment="content">
+    <h1>Id : <span th:text="${book.getId()}"></span></h1>
+    <h1>Title : <span th:text="${book.getTitle()}"></span></h1>
+    <h1>Author : <span th:text="${book.getAuthor()}"></span></h1>
+    <h1>Price : <span th:text="${book.getPrice()}"></span></h1>
+    <h1><a href="/books">Quay lại</a></h1>
+
+</main>
+
+</body>
+</html>
